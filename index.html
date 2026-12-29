@@ -32,51 +32,49 @@
 </header>
 
 <section class="hero" id="home">
-    <div class="hero-content">
-        <span>WELCOME TO DHARANI MAT KADE</span>
-        <h2>ඔබට අවශ්‍ය සියලුම<br>රබර් මැට් වර්ග</h2>
-        <p>ගුණාත්මක රබර් මැට් නිෂ්පාදන එකම තැනකින්.</p>
-        <a href="#products" class="main-btn">නිෂ්පාදන බලන්න</a>
+    
+<div class="product-container">
+
+    <!-- Vehicle Mats -->
+    <div class="product-card">
+        <img src="https://c.cdnmp.net/872151001/custom/cat/cat_thumb_109.png?rv=1758887839">
+
+        <h3>වාහන මැට්</h3>
+        <p>වාහන සඳහා විවිධ මැට් වර්ග.</p>
+
+        <select id="vehicleMatType">
+            <option value="">මැට් වර්ගය තෝරන්න</option>
+            <option value="Rubber Mat">Rubber Mat</option>
+            <option value="Coil Mat">Coil Mat</option>
+        </select>
+
+        <button onclick="orderVehicleMat()">විමසන්න</button>
     </div>
-</section>
 
-<section class="products" id="products">
-    <h2>අපගේ නිෂ්පාදන</h2>
-    <p>ඔබට අවශ්‍ය මැට් වර්ග තෝරාගන්න.</p>
+    <!-- Home Mats -->
+    <div class="product-card">
+        <img src="https://judgeme.imgix.net/rinkit-com/1744815506__0__U6RnU-MS__e2a6b244-02c1-4428-8b2b-9b86d946a46a__original.jpg">
 
-    <div class="product-container">
+        <h3>නිවාස මැට්</h3>
+        <p>නිවාස සඳහා විවිධ මැට් වර්ග.</p>
+        <p class="price">මිල විමසන්න</p>
 
-        <div class="product-card">
-            <img src="https://c.cdnmp.net/872151001/custom/cat/cat_thumb_109.png?rv=1758887839&utm_source=chatgpt.com">
-            <h3>වාහන මැට්</h3>
-            <p>වාහන සඳහා රබර් මැට් වර්ග.</p>
-            <p class="price">මිල විමසන්න</p>
-            <button onclick="orderProduct('වාහන මැට්')">විමසන්න
-
-            </button>
-        </div>
-
-        <div class="product-card">
-            <img src="https://judgeme.imgix.net/rinkit-com/1744815506__0__U6RnU-MS__e2a6b244-02c1-4428-8b2b-9b86d946a46a__original.jpg?utm_source=chatgpt.com">
-            <h3>නිවාස මැට්</h3>
-            <p>නිවාස සඳහා විවිධ මැට් වර්ග.</p>
-            <p class="price">මිල විමසන්න</p>
-            <button onclick="orderProduct('නිවාස මැට්')">විමසන්න
-
-            </button>
-        </div>
-
-        <div class="product-card">
-              <img src="https://amsdistributors.co.nz/cdn/shop/products/SafetyCushion150x90-Black.png?v=1643681811&width=3840&utm_source=chatgpt.com">
-            <h3>කර්මාන්ත මැට්</h3>
-            <p>කර්මාන්ත සඳහා රබර් මැට්.</p>
-            <p class="price">මිල විමසන්න</p>
-            <button onclick="orderProduct('කර්මාන්ත මැට්')">විමසන්න
-
-            </button>
-        </div>
-
+        <button onclick="orderProduct('නිවාස මැට්')">විමසන්න</button>
     </div>
+
+    <!-- Industrial Mats -->
+    <div class="product-card">
+        <img src="https://amsdistributors.co.nz/cdn/shop/products/SafetyCushion150x90-Black.png?v=1643681811&width=3840">
+
+        <h3>කර්මාන්ත මැට්</h3>
+        <p>කර්මාන්ත සඳහා රබර් මැට්.</p>
+        <p class="price">මිල විමසන්න</p>
+
+        <button onclick="orderProduct('කර්මාන්ත මැට්')">විමසන්න</button>
+    </div>
+
+</div>
+
 </section>
 
 <section class="about" id="about">
