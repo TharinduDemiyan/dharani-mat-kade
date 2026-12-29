@@ -294,3 +294,19 @@ footer {
         transform: translateY(0);
     }
 }
+@media (min-width: 701px) {
+    .product-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: stretch;
+        flex-wrap: nowrap;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .product-card {
+        width: 280px;
+        flex-shrink: 0;
+    }
+}
