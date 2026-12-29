@@ -25,3 +25,23 @@ function orderProduct(productName) {
 }
 
 console.log("Dharani Mat Kade Website Loaded!");
+function orderVehicleMat() {
+    const selectedMat = document.getElementById("vehicleMatType").value;
+
+    if (selectedMat === "") {
+        alert("කරුණාකර මැට් වර්ගයක් තෝරන්න.");
+        return;
+    }
+
+    orderProduct("වාහන මැට් - " + selectedMat);
+}
+function orderVehicleMat() {
+    const selectedMat = document.getElementById("vehicleMatType").value;
+
+    if (!selectedMat) {
+        alert("කරුණාකර මැට් වර්ගයක් තෝරන්න.");
+        return;
+    }
+
+    orderProduct("වාහන මැට් - " + selectedMat);
+}
