@@ -431,3 +431,10 @@ footer {
         max-width: 350px;
     }
 }
+
+.logo img {
+    width: 180px;
+    height: 70px;
+    object-fit: contain;
+    display: block;
+}
