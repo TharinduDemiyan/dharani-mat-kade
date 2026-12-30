@@ -432,9 +432,11 @@ footer {
     }
 }
 
+
 .logo img {
-    width: 180px;
-    height: 70px;
+    width: 250px;
+    height: 100px;
     object-fit: contain;
     display: block;
 }
+
