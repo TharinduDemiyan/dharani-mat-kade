@@ -47,31 +47,22 @@ nav a:hover {
     color: #b8d8a9;
 }
 
+
 .hero {
     min-height: 480px;
-    background: linear-gradient(120deg, #153d2b, #527d54);
+    background:
+        linear-gradient(
+            90deg,
+            rgba(15, 45, 30, 0.92),
+            rgba(15, 45, 30, 0.25)
+        ),
+        url("images/banner.jpg") center/cover no-repeat;
     display: flex;
     align-items: center;
     padding: 70px 9%;
     color: white;
 }
 
-.hero-content span {
-    color: #d4e8c9;
-    letter-spacing: 3px;
-    font-size: 13px;
-}
-
-.hero h2 {
-    font-size: 48px;
-    margin: 25px 0;
-    line-height: 1.4;
-}
-
-.hero p {
-    font-size: 18px;
-    margin-bottom: 30px;
-}
 
 .main-btn {
     display: inline-block;
@@ -438,5 +429,35 @@ footer {
     height: 100px;
     object-fit: contain;
     display: block;
+}
+
+.hero-content {
+    max-width: 550px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content span {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+    line-height: 1.5;
+    margin: 0 0 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-content .main-btn {
+    display: inline-block;
+    margin-top: 5px;
 }
 
